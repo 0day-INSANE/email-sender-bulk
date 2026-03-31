@@ -1,0 +1,40 @@
+═══════════════════════════════════════════════════════════════
+  EMAIL SENDER - AVVIO RAPIDO
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Esegui il programma
+────────────────────────────
+python3 email_sender_multilingua.py
+
+STEP 2: Scegli lingua (1-5)
+────────────────────────────
+1. 🇮🇹 Italiano
+2. 🇬🇧 English
+3. 🇷🇺 Русский
+4. 🇨🇳 中文
+5. 🇮🇳 हिंदी
+
+STEP 3: Dal menu, seleziona:
+────────────────────────────
+1. Seleziona provider SMTP (es: 1 = Gmail)
+2. Inserisci credenziali (email + password)
+3. Carica lista destinatari (colleagues.txt)
+4. Scrivi messaggio (oggetto + corpo)
+5. Visualizza riepilogo (facoltativo)
+6. INVIA EMAIL
+
+STEP 4: Conferma e fatto!
+────────────────────────────
+Il programma invierà le email e mostrerà il risultato.
+
+═══════════════════════════════════════════════════════════════
+
+FILE NECESSARI:
+- colleagues.txt (lista email, una per riga)
+
+FILE OPZIONALI:
+- smtp_providers_config.json (se vuoi aggiungere provider custom)
+
+LEGGI I PDF MANUALI PER DETTAGLI COMPLETI!
+
+═══════════════════════════════════════════════════════════════

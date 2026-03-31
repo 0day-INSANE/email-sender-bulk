@@ -1,0 +1,58 @@
+{
+  "providers": [
+    {
+      "name": "Mail.ru (Russia)",
+      "host": "smtp.mail.ru",
+      "port": 587,
+      "info": "Provider email russo - Richiede password app"
+    },
+    {
+      "name": "Yandex (Russia)",
+      "host": "smtp.yandex.com",
+      "port": 587,
+      "info": "Email russa - Password standard"
+    },
+    {
+      "name": "Rambler (Russia)",
+      "host": "smtp.rambler.ru",
+      "port": 587,
+      "info": "Provider russo alternativo"
+    },
+    {
+      "name": "Tencent QQ (Cina)",
+      "host": "smtp.qq.com",
+      "port": 587,
+      "info": "Email QQ cinese"
+    },
+    {
+      "name": "163.com (Cina)",
+      "host": "smtp.163.com",
+      "port": 587,
+      "info": "Email cinese NetEase"
+    },
+    {
+      "name": "Daum (Corea)",
+      "host": "smtp.daum.net",
+      "port": 587,
+      "info": "Email coreana Daum"
+    },
+    {
+      "name": "Naver (Corea)",
+      "host": "smtp.naver.com",
+      "port": 465,
+      "info": "Email coreana Naver - Usa SSL"
+    },
+    {
+      "name": "GMX (Germania)",
+      "host": "smtp.gmx.com",
+      "port": 587,
+      "info": "Email tedesca GMX"
+    },
+    {
+      "name": "Web.de (Germania)",
+      "host": "smtp.web.de",
+      "port": 587,
+      "info": "Email tedesca Web.de"
+    }
+  ]
+}

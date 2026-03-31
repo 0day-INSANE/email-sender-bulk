@@ -1,0 +1,4 @@
+amico1@gmail.com
+amico2@gmail.com
+collega1@example.com
+collega2@example.com
